@@ -1,5 +1,5 @@
 # 💫 About Me:
-🚀 Working on crypto-integrated projects like e-commerce & Web3 apps  <br>🌱 Learning cryptography, blockchain internals & DSA  <br>🤝 Open to collaborating on Web3, DeFi & backend systems  <br>💬 Ask me about DSA, smart contracts & system design  <br>⚡ Fun fact: I enjoy optimizing algorithms and breaking blockchains (ethically 😄)<br>
+🚀 Working on crypto-integrated projects like e-commerce & Web3 apps  <br>🌱 Learning cryptography, blockchain internals & DSA  <br>🤝 Open to collaborating on Web3, DeFi & backend systems  <br>💬 Ask me about DSA, smart contracts & system design  <br>⚡ Fun fact: I enjoy optimizing algorithms and breaking blockchains (ethically 😄)<br> 
 
 
 ## 🌐 Socials:
