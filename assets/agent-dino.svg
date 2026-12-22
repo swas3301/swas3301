@@ -1,0 +1,26 @@
+<svg width="900" height="180" viewBox="0 0 900 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t"><title id="t">A Tyrannosaurus rex beside a console: build secure backends and Web3 apps</title>
+<style>.f{animation:f 3.6s ease-in-out infinite}.e{animation:e 4.5s ease-in-out infinite;transform-origin:160px 42px}.p{animation:p 1.8s ease-in-out infinite}.c{animation:c 1s step-end infinite}
+@keyframes f{50%{transform:translateY(-3px)}}@keyframes e{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.12)}}@keyframes p{50%{opacity:.4}}@keyframes c{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="898" height="178" rx="12" fill="#1a1917" stroke="#4a463f" stroke-width="1.5"/><path d="M218 16V164" stroke="#4a463f"/>
+<g class="f" stroke-linecap="round" stroke-linejoin="round" stroke="#ffb07f" stroke-width="1.8">
+<path d="M110 100C124 96 136 102 134 112C133 119 127 122 124 127L133 138L147 143Q150 147 146 149H127L113 128C116 120 112 112 110 100Z" fill="#5e3429"/>
+<path d="M136 90L146 97L143 106M143 106l5 3M143 106l0 5" fill="none" stroke-width="3" stroke="#d97757"/>
+<path d="M160 56L193 66C192 73 184 76 174 75C162 74 154 76 150 82L142 70Z" fill="#5e3429"/>
+<g fill="#f1e7d3" stroke="none"><path d="M170 63l4.500 1.300l-1.200 -5.500Z"/><path d="M176 65l4.500 1.300l-1.200 -5.500Z"/><path d="M182 66.5l4.500 1.300l-1.200 -5.500Z"/></g>
+<path d="M18 70C40 82 60 80 80 67C96 57 112 57 123 48C130 42 132 32 142 27C149 23 158 23 164 27L171 32L190 37C198 40 201 47 198 54L166 58C160 60 157 64 158 71C152 76 152 84 149 91C145 103 134 111 116 114C100 115 86 109 74 101C54 94 32 88 18 70Z" fill="#8f4c38"/>
+<g fill="#f1e7d3" stroke="none"><path d="M168 56.5l5 .3l-2.200 6.500Z"/><path d="M174 56l5 .3l-2.200 6.500Z"/><path d="M180 55.5l5 .3l-2.200 6.500Z"/><path d="M186 55l5 .3l-2.200 6.500Z"/><path d="M191 54l5 .3l-2.200 6.500Z"/></g>
+<g stroke="#5e3429" stroke-width="3.500" fill="none"><path d="M62 81L66 90M76 74L81 86M90 66L95 77M104 61L108 71M118 56L122 66M131 45L136 53"/></g>
+<path d="M84 84C96 74 117 82 118 98C118 110 109 115 106 122L99 133L106 141L124 145Q127 149 123 151H96L87 134L92 118C81 111 77 95 84 84Z" fill="#6f3b2d"/>
+<path d="M112 143.500V150M118 145V150M136 141V148M142 142.500V148" stroke="#f1e7d3" stroke-width="1.500"/>
+<path d="M136 84L148 92L143 101M143 101l6 1.500M143 101l2.500 5" fill="none" stroke-width="3.500"/>
+<path d="M152 35L166 38" stroke="#5e3429" stroke-width="4"/><g class="e" stroke="none"><circle cx="160" cy="42" r="3.800" fill="#e3c07a"/><path d="M160 38.500V45.500" stroke="#1a1917" stroke-width="1.800"/></g>
+<circle cx="191" cy="43" r="1.400" fill="#1a1917" stroke="none"/></g>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"><text x="110" y="168" text-anchor="middle" font-size="12" fill="#a89f8f">swas-agent · v33.01</text>
+<rect x="240" y="18" width="638" height="144" rx="8" fill="#211e1b" stroke="#4a463f"/><path d="M240 46H878" stroke="#4a463f"/><circle cx="258" cy="32" r="4" fill="#d97757" class="p"/>
+<text x="270" y="36" font-size="12.500" font-weight="600" fill="#f1e7d3">agent-runtime://swas3301</text><text x="862" y="36" text-anchor="end" font-size="12" fill="#ffb07f">● ONLINE</text>
+<text x="256" y="71" font-size="13" xml:space="preserve"><tspan fill="#a89f8f">[USER]</tspan> <tspan fill="#d97757">&gt;</tspan> <tspan fill="#f1e7d3">Build secure backends and Web3 apps</tspan></text>
+<text x="256" y="96" font-size="13" xml:space="preserve"><tspan fill="#ffb07f">[PLAN]</tspan> <tspan fill="#a89f8f">::</tspan> <tspan fill="#f1e7d3">FastAPI + React + crypto payments</tspan></text>
+<text x="256" y="121" font-size="13" xml:space="preserve"><tspan fill="#e3c07a">[EXEC]</tspan> <tspan fill="#a89f8f">::</tspan> <tspan fill="#e3c07a">Learning cryptography, solving DSA in Python</tspan></text>
+<text x="256" y="146" font-size="13" xml:space="preserve"><tspan fill="#d97757">[READY]</tspan> <tspan fill="#a89f8f">&gt;</tspan> <tspan fill="#f1e7d3">Open the console below to connect</tspan> <tspan class="c" fill="#d97757">█</tspan></text>
+</g></svg>
