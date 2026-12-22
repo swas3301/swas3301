@@ -14,7 +14,7 @@
 <br>
 
 <div align="center">
-  <img src="./assets/agent-bot.svg" alt="Cicada robot beside a console: build secure backends and Web3 apps" width="100%" />
+  <img src="./assets/agent-bot.svg" alt="Cute little dinosaur beside a console: build secure backends and Web3 apps" width="100%" />
 </div>
 
 <details>

@@ -1,19 +1,21 @@
-<svg width="900" height="180" viewBox="0 0 900 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t"><title id="t">A cicada-shaped robot beside a console: build secure backends and Web3 apps</title>
-<style>.f{animation:f 3.6s ease-in-out infinite}.e{animation:e 4.5s ease-in-out infinite;transform-origin:110px 72px}.p{animation:p 1.8s ease-in-out infinite}.c{animation:c 1s step-end infinite}
-.wl{animation:wl 1.8s ease-in-out infinite;transform-origin:92px 100px}.wr{animation:wr 1.8s ease-in-out infinite;transform-origin:128px 100px}
+<svg width="900" height="180" viewBox="0 0 900 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t"><title id="t">A cute little dinosaur beside a console: build secure backends and Web3 apps</title>
+<style>.f{animation:f 3.6s ease-in-out infinite}.e{animation:e 4.5s ease-in-out infinite;transform-origin:123px 60px}.p{animation:p 1.8s ease-in-out infinite}.c{animation:c 1s step-end infinite}
 @keyframes f{50%{transform:translateY(-4px)}}@keyframes e{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.12)}}@keyframes p{50%{opacity:.4}}@keyframes c{50%{opacity:0}}
-@keyframes wl{50%{transform:rotate(5deg)}}@keyframes wr{50%{transform:rotate(-5deg)}}
+.tl{animation:tl 1.2s ease-in-out infinite;transform-origin:82px 126px}@keyframes tl{50%{transform:rotate(7deg)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect x="1" y="1" width="898" height="178" rx="12" fill="#1a1917" stroke="#4a463f" stroke-width="1.5"/><path d="M218 16V164" stroke="#4a463f"/>
-<g class="f" stroke-linecap="round" stroke-linejoin="round">
-<g class="wl"><path d="M92 98C62 98 40 116 38 146C62 148 88 136 98 112Z" fill="#ffb07f" fill-opacity=".14" stroke="#ffb07f" stroke-width="1.8"/><path d="M92 104C74 112 56 126 46 142M94 110C84 120 72 132 62 141" stroke="#ffb07f" stroke-opacity=".6" stroke-width="1.2"/></g>
-<g class="wr"><path d="M128 98C158 98 180 116 182 146C158 148 132 136 122 112Z" fill="#ffb07f" fill-opacity=".14" stroke="#ffb07f" stroke-width="1.8"/><path d="M128 104C146 112 164 126 174 142M126 110C136 120 148 132 158 141" stroke="#ffb07f" stroke-opacity=".6" stroke-width="1.2"/></g>
-<path d="M90 96H130V120C130 136 120 148 110 150C100 148 90 136 90 120Z" fill="#211e1b" stroke="#d97757" stroke-width="2"/><path d="M93 112H127M93 124H127M98 136H122" stroke="#d97757" stroke-width="2"/>
-<path d="M98 44C96 32 90 26 82 22M122 44C124 32 130 26 138 22" stroke="#d97757" stroke-width="2.4"/><circle cx="81" cy="21" r="4.500" fill="#ffb07f" class="p"/><circle cx="139" cy="21" r="4.500" fill="#ffb07f" class="p"/>
-<path d="M110 42C134 42 148 54 148 72C148 90 134 100 110 100C86 100 72 90 72 72C72 54 86 42 110 42Z" fill="#211e1b" stroke="#a89f8f" stroke-width="2"/>
-<circle cx="88" cy="72" r="14" fill="#1a1917" stroke="#d97757" stroke-width="2"/><circle cx="132" cy="72" r="14" fill="#1a1917" stroke="#d97757" stroke-width="2"/>
-<g class="e"><circle cx="88" cy="72" r="6.500" fill="#ffb07f"/><circle cx="132" cy="72" r="6.500" fill="#ffb07f"/></g>
-<path d="M104 88Q110 92 116 88" stroke="#f1e7d3" stroke-width="2"/></g>
+<g class="f" stroke-linecap="round" stroke-linejoin="round" stroke="#ffb07f" stroke-width="2">
+<g class="tl"><path d="M80 112C66 120 52 118 42 104C40 124 56 142 84 140Z" fill="#8f4c38"/></g>
+<g fill="#e3c07a" stroke="#e3c07a"><path d="M84 40L73 34L75 49Z"/><path d="M75 58L62 56L69 70Z"/><path d="M77 84L64 87L74 97Z"/><path d="M71 106L60 111L70 117Z" /></g>
+<path d="M82 136V146Q82 150 87 150H97Q101 150 100 145L99 136ZM114 136V146Q114 150 119 150H129Q133 150 132 145L130 134Z" fill="#8f4c38"/>
+<path d="M84 88C74 100 70 116 74 128C78 142 92 145 107 145C124 145 136 138 137 122C138 108 132 98 126 88Z" fill="#8f4c38"/>
+<path d="M99 100C92 110 91 126 98 136C106 141 120 140 127 133C131 121 129 109 122 100Z" fill="#ffb07f" fill-opacity=".85" stroke="none"/>
+<path d="M112 28C136 27 160 40 162 62C164 84 144 95 116 95C90 95 74 82 74 61C74 41 90 29 112 28Z" fill="#8f4c38"/>
+<path d="M95 108Q88 114 94 120M130 106Q138 111 133 118" />
+<g class="e" fill="#1a1917" stroke="none"><ellipse cx="104" cy="60" rx="8" ry="9.500"/><ellipse cx="142" cy="60" rx="8" ry="9.500"/><g fill="#f1e7d3"><circle cx="107" cy="56" r="3.200"/><circle cx="145" cy="56" r="3.200"/><circle cx="101.500" cy="64" r="1.500"/><circle cx="139.500" cy="64" r="1.500"/></g></g>
+<g fill="#d97757" stroke="none"><ellipse cx="91" cy="74" rx="6" ry="3.500"/><ellipse cx="153" cy="74" rx="5" ry="3.500"/></g>
+<path d="M116 74Q119.500 79 123 75Q126.500 79 130 74" stroke="#f1e7d3"/>
+<path d="M120 67.500V68M127 67.500V68" stroke="#1a1917" stroke-width="2.500"/></g>
 <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"><text x="110" y="168" text-anchor="middle" font-size="12" fill="#a89f8f">swas-agent · v33.01</text>
 <rect x="240" y="18" width="638" height="144" rx="8" fill="#211e1b" stroke="#4a463f"/><path d="M240 46H878" stroke="#4a463f"/><circle cx="258" cy="32" r="4" fill="#d97757" class="p"/>
 <text x="270" y="36" font-size="12.500" font-weight="600" fill="#f1e7d3">agent-runtime://swas3301</text><text x="862" y="36" text-anchor="end" font-size="12" fill="#ffb07f">● ONLINE</text>
