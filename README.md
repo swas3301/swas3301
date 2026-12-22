@@ -1,25 +1,147 @@
-# 💫 About Me:
-🚀 Working on crypto-integrated projects like e-commerce & Web3 apps  <br>🌱 Learning cryptography, blockchain internals & DSA  <br>🤝 Open to collaborating on Web3, DeFi & backend systems  <br>💬 Ask me about DSA, smart contracts & system design  <br>⚡ Fun fact: I enjoy optimizing algorithms and breaking blockchains (ethically 😄)<br> 
+<div align="center">
+  <img src="./assets/banner.svg" alt="swas3301. Building secure systems. Breaking assumptions." width="100%" />
+</div>
 
+<br>
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/swastik) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://facebook.com/swastik) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://instagram.com/swastik) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://linkedin.com/swastik) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/https://reddit.com/swastik) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/swastik) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https:/youtube.com/swastik) 
+<div align="center">
+  <a href="https://swas3301.tech"><img src="https://img.shields.io/badge/Portfolio-211E1B?style=for-the-badge&logo=googlechrome&logoColor=D97757" height="30" alt="Portfolio" /></a>
+  <a href="mailto:swastiksinha380@gmail.com"><img src="https://img.shields.io/badge/Email-211E1B?style=for-the-badge&logo=gmail&logoColor=D97757" height="30" alt="Email" /></a>
+  <a href="https://github.com/swas3301"><img src="https://img.shields.io/badge/GitHub-211E1B?style=for-the-badge&logo=github&logoColor=F1E7D3" height="30" alt="GitHub" /></a>
+  <img src="https://komarev.com/ghpvc/?username=swas3301&label=Views&color=D97757&labelColor=211E1B&style=for-the-badge" height="30" alt="Profile views" />
+</div>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=swas3301&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=swas3301&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=swas3301&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<br>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=swas3301&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<div align="center">
+  <img src="./assets/terminal.svg" alt="Backend, Web3 and security developer. Learning cryptography, blockchain internals and DSA." width="100%" />
+</div>
 
----
-[![](https://visitcount.itsvg.in/api?id=swas3301&icon=0&color=0)](https://visitcount.itsvg.in)
+<br>
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/httpsL//buymeacofee.com/swastik) [![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/httpsL//buymeacofee.com/swastik) 
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3><code>// 01. about</code></h3>
+      <p>I'm Swastik, a <strong>computer engineering student</strong> from India. I work on backends, crypto-integrated apps and security tools.</p>
+      <ul>
+        <li><code>building</code>: e-commerce and Web3 apps</li>
+        <li><code>learning</code>: cryptography, blockchain internals, DSA</li>
+        <li><code>collab</code>: Web3, DeFi and backend systems</li>
+        <li><code>ask me</code>: DSA, smart contracts, system design</li>
+      </ul>
+  </td>
+    <td width="50%" valign="top">
+      <h3><code>// 02. config.py</code></h3>
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+```python
+swas3301 = {
+    "role": "Backend, Web3 & Security",
+    "location": "India",
+    "main_language": "Python",
+    "site": "swas3301.tech",
+    "fun_fact": "I break blockchains "
+                "(ethically)",
+}
+```
+
+  </td>
+  </tr>
+</table>
+
+<br>
+
+<h3><code>// 03. projects</code></h3>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Souryakiit/DevShield">DevShield</a></h4>
+      <p>Pre-build gate for supply-chain risk. Keeps an approved baseline of a workspace and scores whatever changed since. Team project.</p>
+      <p><code>Python, Java, TypeScript</code></p>
+  </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/swas3301/chessify">chessify</a></h4>
+      <p>Play chess by voice. Speech recognition runs offline, OpenCV finds the board, and the mouse makes the move.</p>
+      <p><code>Python, Vosk, OpenCV</code></p>
+  </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/swas3301/website">website</a></h4>
+      <p>My portfolio, live at <a href="https://swas3301.tech">swas3301.tech</a>. There is a 3301 puzzle hidden in it.</p>
+      <p><code>React, Tailwind, Framer Motion</code></p>
+  </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/swas3301/ecommerce">ecommerce</a></h4>
+      <p>Store with an admin side: products, orders, customers, discount codes and sales analytics.</p>
+      <p><code>FastAPI, SQLAlchemy, React</code></p>
+  </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/swas3301/port-scanner">port-scanner</a></h4>
+      <p>TCP port scanner built directly on sockets.</p>
+      <p><code>Python</code></p>
+  </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/swas3301/dsa">dsa</a></h4>
+      <p>My LeetCode solutions, sorted by topic: arrays, stacks, linked lists, trees, binary search and more.</p>
+      <p><code>Python</code></p>
+  </td>
+  </tr>
+</table>
+
+<br>
+
+<h3><code>// 04. tech-stack</code></h3>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <p>
+        <code>languages</code><br>
+        <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,rust,go,php,bash,html&perline=6&theme=dark" alt="languages: python, c, cpp, java, js, ts, rust, go, php, bash, html" />
+      </p>
+      <p>
+        <code>frameworks</code><br>
+        <img src="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs,nextjs,vite,bootstrap&perline=6&theme=dark" alt="frameworks: fastapi, django, flask, nodejs, nextjs, vite, bootstrap" />
+      </p>
+  </td>
+    <td width="50%" valign="top">
+      <p>
+        <code>databases</code><br>
+        <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb&perline=6&theme=dark" alt="databases: postgres, mysql, sqlite, mongodb" />
+      </p>
+      <p>
+        <code>cloud and servers</code><br>
+        <img src="https://skillicons.dev/icons?i=aws,gcp,azure,cloudflare,heroku,netlify,docker,nginx&perline=6&theme=dark" alt="cloud and servers: aws, gcp, azure, cloudflare, heroku, netlify, docker, nginx" />
+      </p>
+      <p>
+        <code>ml, testing and design</code><br>
+        <img src="https://skillicons.dev/icons?i=tensorflow,selenium,figma&perline=6&theme=dark" alt="ml, testing and design: tensorflow, selenium, figma" />
+      </p>
+  </td>
+  </tr>
+</table>
+
+<br>
+
+<h3><code>// 05. github-analytics</code></h3>
+
+<div align="center">
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=swas3301&show_icons=true&include_all_commits=true&count_private=true&bg_color=1A1917&border_color=3A3732&title_color=D97757&icon_color=FFB07F&text_color=F1E7D3" alt="GitHub stats" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=swas3301&background=1A1917&border=3A3732&stroke=3A3732&ring=D97757&fire=FFB07F&currStreakNum=F1E7D3&sideNums=F1E7D3&currStreakLabel=D97757&sideLabels=A89F8F&dates=A89F8F" alt="GitHub streak" />
+</div>
+
+<br>
+
+<div align="center">
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=swas3301&layout=compact&langs_count=8&bg_color=1A1917&border_color=3A3732&title_color=D97757&icon_color=FFB07F&text_color=F1E7D3" alt="Most used languages" />
+</div>
+
+<br>
+
+<div align="center">
+  <a href="https://swas3301.tech"><img src="./assets/footer.svg" alt="swas3301.tech. Open to Web3, DeFi and backend work." width="100%" /></a>
+</div>
