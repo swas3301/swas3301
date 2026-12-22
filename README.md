@@ -14,8 +14,26 @@
 <br>
 
 <div align="center">
-  <img src="./assets/terminal.svg" alt="Backend, Web3 and security developer. Learning cryptography, blockchain internals and DSA." width="100%" />
+  <img src="./assets/agent-bot.svg" alt="Cicada robot beside a console: build secure backends and Web3 apps" width="100%" />
 </div>
+
+<details>
+  <summary><code>🤖 agent@swas3301:~$</code> <b>Open Interactive Agent Console</b> (click to expand)</summary>
+
+```bash
+$ swas-agent --capabilities
+> [1] Backend    -> Python, FastAPI, Django, Flask, Node.js
+> [2] Web3       -> crypto payments, DeFi, smart contracts
+> [3] Security   -> port scanning, supply-chain checks, cryptography
+
+$ swas-agent --connect
+```
+
+- **Portfolio:** [swas3301.tech](https://swas3301.tech)
+- **GitHub:** [github.com/swas3301](https://github.com/swas3301)
+- **Email:** [swastiksinha380@gmail.com](mailto:swastiksinha380@gmail.com)
+
+</details>
 
 <br>
 
