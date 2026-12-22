@@ -14,7 +14,7 @@
 <br>
 
 <div align="center">
-  <img src="./assets/agent-dino.svg" alt="T. rex beside a console: build secure backends and Web3 apps" width="100%" />
+  <img src="./assets/stego-run.svg" alt="Pixel stegosaurus jumping over blocks beside a console: build secure backends and Web3 apps" width="100%" />
 </div>
 
 <details>
